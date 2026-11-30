@@ -17,12 +17,12 @@ cover:
 # <!-- --- -->
 
 ---
+<span style="color: #818589;">Rodrigo Ferrer-Chavez, Jason J. Wang, Aarynn L. Carter, Beth Biller, et al.</span>
+<!-- ##### Download-->
 
-<!-- ##### Download
-
-+ [Paper](paper1.pdf)
+<!-- + [Paper](paper1.pdf)
 + [Online appendix](appendix1.pdf)
-+ [Code and data](https://github.com/pmichaillat/feru) -->
++ [Code and data](https://github.com/pmichaillat/feru) --> 
 
 ---
 
@@ -40,9 +40,11 @@ I am leading the systematic analysis of more than 100 JWST/NIRCam coronagraphic 
 
 This dataset, in various forms, has been extensively used by our collaboration to image faint planets ([Ferrer-Chavez et al. 2026a](https://scixplorer.org/abs/2026ApJ..1010L..19F/abstract)), debris disks ([Crotts et al. 2025](https://scixplorer.org/abs/2025ApJ...987L..41C/abstract),[Palatnik et al. 2025](https://scixplorer.org/abs/2025ApJ...995..149P/abstract),[Crotts et al. 2026](https://scixplorer.org/abs/2026ApJ..1008...22C/abstract)) and to quantify the planet detection sensitivity of JWST/NIRCam ([Strampelli et al. 2026](https://scixplorer.org/abs/2026arXiv261121468S/abstract)).
 
-The dataset is publicly available in [this Zenodo repository](https://zenodo.org/records/24119856), with usage instructions in [this Github repository](https://github.com/rferrerc/PSFLibrary/tree/main).
+<!-- The dataset is publicly available in [this Zenodo repository](https://zenodo.org/records/24119856), with usage instructions in [this Github repository](https://github.com/rferrerc/PSFLibrary/tree/main). -->
 
-You can read the paper [here](https://scixplorer.org/abs/2026arXiv261118912F/abstract).
++ Paper (accepted to AJ): [sciX link](https://scixplorer.org/abs/2026arXiv261118912F/abstract)
++ Dataset and code repository: [Zenodo](https://zenodo.org/records/24119856)
++ Tutorial: [Github](https://github.com/rferrerc/PSFLibrary/tree/main)
 
 ---
 

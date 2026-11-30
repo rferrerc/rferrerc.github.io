@@ -17,12 +17,19 @@ cover:
 # <!-- --- -->
 
 ---
+<span style="color: #818589;">Rodrigo Ferrer-Chavez, Jason J. Wang, Katherine L. Bouman, William T. Freeman, Laurent Pueyo, Brandon Y. Feng, Marshall D. Perrin</span>
+
+
+
+<!-- --- -->
 
 <!-- ##### Download
 
 + [Paper](paper1.pdf)
 + [Online appendix](appendix1.pdf)
 + [Code and data](https://github.com/pmichaillat/feru) -->
+
+<!-- Paper co-authors: -->
 
 ---
 
@@ -36,9 +43,13 @@ cover:
 
 A major challenge in exoplanet imaging is to effectively remove starlight from our observations while keeping the light from the planet. Due to planets being orders-of-magnitude fainter than their host star, even small residuals of starlight can hide a planet. 
 
-I lead the development of FLIP: a framework using modern computational tools and explicit instrument models to reveal much fainter planets than we were able before. Our first work demonstrating this on real, on-sky data was published in Nature, where we apply it to the JWST/NIRCam coronagraphs. You can read the paper [here](https://www.nature.com/articles/s41586-026-11213-z).
+I lead the development of FLIP: a framework using modern computational tools and explicit instrument models to reveal much fainter planets than we were able before. Our first work demonstrating this on real, on-sky data was published in *Nature*, where we apply it to the JWST/NIRCam coronagraphs.
 
-I am Principal Investigator of a Cycle 4 JWST program (AR 7942) and a Cycle 5 JWST Legacy program (AR 11751) aiming to further develop and apply this framework. We have several exciting results coming up soon, so stay tuned for our future papers! 
+I am Principal Investigator of a Cycle 4 JWST program ([AR 7942](https://www.stsci.edu/jwst-program-info/program/?program=7942)) and a Cycle 5 JWST Legacy program ([AR 11751](https://www.stsci.edu/jwst-program-info/program/?program=11751)) aiming to further develop and apply this framework. We have several exciting results coming up soon, so stay tuned for our future papers! 
+
++ Paper: [Nature PDF](https://www.nature.com/articles/s41586-026-11213-z)
++ Code: [pyFLIP Github](https://github.com/rferrerc/pyflip/tree/main)
++ Code documentation: [pyFLIP ReadTheDocs](https://pyflip.readthedocs.io/en/latest/)
 
 ---
 

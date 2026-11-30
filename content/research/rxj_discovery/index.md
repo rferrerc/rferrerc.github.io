@@ -4,8 +4,8 @@ weight: 2
 # date: 2013-01-15
 # tags: ["philology","oleic science","history of oil","Mediterranean world"]
 # author: ["Detlev Amadeus Unterholzer","Moritz-Maria von Igelfeld"]
-description: "In this work, I confirm the discovery of a young giant planet orbiting the young M-dwarf RX J0534, a ~675K planet on a ~14 au orbit." 
-summary: "In this work, I confirm the discovery of a young giant planet orbiting the young M-dwarf RX J0534, a ~675K planet on a ~14 au orbit." 
+description: "In this work, I confirm the discovery of a young giant planet orbiting the young M-dwarf RX J0534." 
+summary: "In this work, I confirm the discovery of a young giant planet orbiting the young M-dwarf RX J0534." 
 cover:
     image: "rxj.png"
     alt: "Discovery of a giant planet around a dwarf star"
@@ -17,15 +17,16 @@ cover:
 # <!-- --- -->
 
 ---
-
+<span style="color: #818589;">Rodrigo Ferrer-Chavez, Jason J. Wang, Kevin Wagner, Kellen Lawson, Aarynn L. Carter, Beth Biller, Raphael Bendahan-West, Patrick McCreery, Patricia Luppe, et al.</span>
 <!-- ##### Download
 
 + [Paper](paper1.pdf)
 + [Online appendix](appendix1.pdf)
 + [Code and data](https://github.com/pmichaillat/feru) -->
 
----
 
+
+---
 ##### Figure 1 from paper: JWST/NIRCam image of the RX J0534 system.
 
 ![](rxj.png)
@@ -34,7 +35,9 @@ cover:
 
 ##### Summary
 
-I led the analysis of JWST observations that discovered and confirmed RX J0534.0-0221 b (RX J0534 b), a directly-imaged giant planet orbiting an M dwarf in Beta Pictoris. This is one of the rare giant planets directly-imaged with an M dwarf host, and (depending on how you divide it) the first one orbiting at Solar System scales (14 au) to be confirmed with common proper motion. This planet is a great laboratory to study the formation of giant planets around low-mass stars, which are typically a challenging outcome of planet formation. You can read the paper [here](https://scixplorer.org/abs/2026ApJ..1010L..19F/abstract).
+I led the analysis of JWST observations that discovered and confirmed RX J0534.0-0221 b (RX J0534 b), a directly-imaged giant planet orbiting an M dwarf in Beta Pictoris. This is one of the rare giant planets directly-imaged with an M dwarf host, and (depending on how you divide it) the first one orbiting at Solar System scales (14 au) to be confirmed with common proper motion. This planet is a great laboratory to study the formation of giant planets around low-mass stars, which are typically a challenging outcome of planet formation. 
+
++ Paper: [sciX link](https://scixplorer.org/abs/2026ApJ..1010L..19F/abstract).
 
 ---
 
