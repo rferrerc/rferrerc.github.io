@@ -33,7 +33,7 @@ cover:
 
 ---
 
-##### Adapted from Figure 2 from paper: Giant planet 51 Eridani b revealed with FLIP.
+##### Adapted from Figure 2 from paper: Giant planet 51 Eridani b revealed with FLIP (credit: Rodrigo Ferrer-Chavez).
 
 ![](image_comparison.png)
 
@@ -53,6 +53,21 @@ I am Principal Investigator of a Cycle 4 JWST program ([AR 7942](https://www.sts
 
 ---
 
+##### Selected media coverage
+
+- *Nature Research Briefing*: Faint exoplanets detected using computational approach to remove glare from stars ([article link](https://www.nature.com/articles/d41586-026-03295-6))
+- *Science*: Astronomers sharpen JWST’s view of distant worlds ([article link](https://www.science.org/content/article/astronomers-sharpen-jwst-s-view-distant-worlds))
+- *Scientific American*: NASA’s James Webb Space Telescope is wobbly—scientists have a fix that could reveal new alien worlds ([article link](https://www.scientificamerican.com/article/nasas-james-webb-space-telescope-is-wobbly-scientists-have-a-fix-that-could-reveal-new-alien-worlds/))
+- *NPR All Things Considered*: This week in science: PTSD prediction, phishing while tired, an exoplanet ([episode link](https://www.npr.org/2026/11/12/nx-s1-6031982/this-week-in-science-ptsd-prediction-phishing-while-tired-an-exoplanet))
+
+---
+
+##### Visualization: Revealing giant planet 51 Eridani b with FLIP (credit: Rodrigo Ferrer-Chavez).
+
+{{< youtube kz-Tr7ScQI4 >}}
+
+---
+
 ##### Paper abstract
 
 Exoplanet imaging is the main method for detailed characterization of planets orbiting beyond 1 au, but it requires suppressing the bright glare of the star to see the faint planet light. As well as sophisticated instrumentation, effective image processing is necessary for starlight suppression, which continues to be a substantial limitation. Standard algorithms use reference images for starlight modelling and thus they are limited by inevitable telescope instabilities that change from reference to science observation. Addressing this challenge will increase the number of planets amenable to direct imaging and will be a notable step towards imaging exo-Earths with future observatories. 
@@ -60,15 +75,6 @@ Exoplanet imaging is the main method for detailed characterization of planets or
 Here we present a new physics-based method for starlight subtraction. Our method combines a multistep optimization with a flexible physical model to produce a starlight model, allowing modelling and compensation of instrument instabilities. We use automatic differentiation (autodiff) to optimize millions of model parameters. We demonstrate our method on observations from the James Webb Space Telescope (JWST) Near-InfraRed Camera (NIRCam) coronagraph instrument. We achieve sensitivity 2–15 times superior to standard techniques, including the first detection of 51 Eridani b at 4.3 μm. 
 
 This is the first time, to our knowledge, that such an approach has demonstrated substantially improved sensitivity on real, on-sky coronagraphic imaging. Our framework can be extended to other current and future ground-based and space-based observatories, including the Nancy Grace Roman Space Telescope and the Habitable Worlds Observatory (HWO), potentially relaxing the unprecedented stability requirements needed to make these a success.
-
----
-
-##### Selected media coverage
-
-- *Nature Research Briefing*: Faint exoplanets detected using computational approach to remove glare from stars ([article link](https://www.nature.com/articles/d41586-026-03295-6))
-- *Science*: Astronomers sharpen JWST’s view of distant worlds ([article link](https://www.science.org/content/article/astronomers-sharpen-jwst-s-view-distant-worlds))
-- *Scientific American*: NASA’s James Webb Space Telescope is wobbly—scientists have a fix that could reveal new alien worlds ([article link](https://www.scientificamerican.com/article/nasas-james-webb-space-telescope-is-wobbly-scientists-have-a-fix-that-could-reveal-new-alien-worlds/))
-- *NPR All Things Considered*: This week in science: PTSD prediction, phishing while tired, an exoplanet ([episode link](https://www.npr.org/2026/11/12/nx-s1-6031982/this-week-in-science-ptsd-prediction-phishing-while-tired-an-exoplanet))
 
 ---
 
