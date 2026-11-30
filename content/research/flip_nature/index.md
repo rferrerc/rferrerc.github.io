@@ -55,6 +55,8 @@ I am Principal Investigator of a Cycle 4 JWST program ([AR 7942](https://www.sts
 
 ##### Selected media coverage
 
+- *Northwestern Now*: Hidden planet emerges from the glare ([article link](https://news.northwestern.edu/stories/2026/11/hidden-planet-emerges-from-the-glare))
+- *Caltech News*: Erasing the Stars to Find Exoplanets ([article link](https://www.caltech.edu/about/news/erasing-the-stars-to-find-exoplanets))
 - *Nature Research Briefing*: Faint exoplanets detected using computational approach to remove glare from stars ([article link](https://www.nature.com/articles/d41586-026-03295-6))
 - *Science*: Astronomers sharpen JWST’s view of distant worlds ([article link](https://www.science.org/content/article/astronomers-sharpen-jwst-s-view-distant-worlds))
 - *Scientific American*: NASA’s James Webb Space Telescope is wobbly—scientists have a fix that could reveal new alien worlds ([article link](https://www.scientificamerican.com/article/nasas-james-webb-space-telescope-is-wobbly-scientists-have-a-fix-that-could-reveal-new-alien-worlds/))
