@@ -14,7 +14,7 @@ menu:
     main:
         - name: About
           url: about/
-          weight: 5 
+          weight: 1 
         - name: Research
           url: research/
           weight: 2
@@ -25,7 +25,7 @@ menu:
           url: favorite_things/
           weight: 4 
         - name: CV
-          url: https://drive.google.com/file/d/1Ga-T-71PtxKa_GI3P8ejQatJh8d-rcTN/view
+          url: https://drive.google.com/file/d/14y0Zt09DKkpymLOHLh-hb2UijYBC8xSv/view?usp=sharing
           weight: 6
 
 params:
@@ -74,7 +74,7 @@ params:
             # - name: Archive
             #   url: archive/
             - name: CV
-              url: https://drive.google.com/file/d/1Ga-T-71PtxKa_GI3P8ejQatJh8d-rcTN/view
+              url: https://drive.google.com/file/d/14y0Zt09DKkpymLOHLh-hb2UijYBC8xSv/view?usp=sharing
 
     # socialIcons:
     #     - name: CV
