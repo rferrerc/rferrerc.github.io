@@ -62,7 +62,7 @@ We show that our library improves sensitivity at close separations in most teste
 
 ##### Citation
 
-Ferrer-Chavez, Rodrigo, et al. "The JWST Sub-Jupiters Survey: The impact of a large JWST/NIRCam PSF library on exoplanet imaging detection sensitivity." arXiv preprint arXiv:2611.18912 (2026).
+Rodrigo Ferrer-Chavez et al 2027 AJ 173 16.
 
 ```latex
 @ARTICLE{ferrerchavez2026c,
