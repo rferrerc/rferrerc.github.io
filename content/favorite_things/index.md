@@ -37,6 +37,7 @@ title: "My Favorite Things"
   <li>The combo coconut milk + turmeric when cooking.</li>
   <li>Scientific philosophy of mind (e.g., anything by Peter Godfrey-Smith or Daniel Dennett).</li>
   <li>Octopuses.</li>
+  <li>The concept of the Wuxi Finger Hold, from Kung Fu Panda.</li>
   <li><a href="https://www.goodreads.com/quotes/7588037-for-then-i-lost-all-sense-of-the-place-in">This passage</a> from In Search of Lost Time, by Marcel Proust.</li>
   <li>Any kind of sport with friends (esp. tennis, bouldering and basketball).</li>
   <li>Attack on Titan.</li>

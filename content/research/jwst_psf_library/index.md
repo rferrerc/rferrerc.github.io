@@ -42,7 +42,7 @@ This dataset, in various forms, has been extensively used by our collaboration t
 
 <!-- The dataset is publicly available in [this Zenodo repository](https://zenodo.org/records/24119856), with usage instructions in [this Github repository](https://github.com/rferrerc/PSFLibrary/tree/main). -->
 
-+ Paper (accepted to AJ): [sciX link](https://scixplorer.org/abs/2026arXiv261118912F/abstract)
++ Paper (accepted to AJ): [sciX link](https://scixplorer.org/abs/2027AJ....173...16F/abstract)
 + Dataset and code repository: [Zenodo](https://zenodo.org/records/24119856)
 + Tutorial: [Github](https://github.com/rferrerc/PSFLibrary/tree/main)
 
@@ -66,22 +66,23 @@ Ferrer-Chavez, Rodrigo, et al. "The JWST Sub-Jupiters Survey: The impact of a la
 
 ```latex
 @ARTICLE{ferrerchavez2026c,
-       author = {{Ferrer-Chavez}, Rodrigo and {Wang}, Jason J. and {Carter}, Aarynn L. and {Biller}, Beth and {Bogat}, Ellis and {Kane}, Rohan and {Strampelli}, Giovanni M. and {Balmer}, William O. and {Booth}, Mark and {Perrin}, Marshall and et al.},
-        title = "{The JWST Sub-Jupiters Survey: The impact of a large JWST/NIRCam PSF library on exoplanet imaging detection sensitivity}",
-      journal = {arXiv e-prints},
-     keywords = {Earth and Planetary Astrophysics, Instrumentation and Methods for Astrophysics},
-         year = 2026,
-        month = nov,
-          eid = {arXiv:2611.18912},
-        pages = {arXiv:2611.18912},
-          doi = {10.48550/arXiv.2611.18912},
+       author = {{Ferrer-Chavez}, Rodrigo and {Wang}, Jason and {Carter}, Aarynn L. and {Biller}, Beth and {Bogat}, Ellis and {Kane}, Rohan and {Strampelli}, Giovanni M. and {Balmer}, William O. and {Booth}, Mark and {Perrin}, Marshall and et al.},
+        title = "{The JWST Sub-Jupiters Survey: The Impact of a Large JWST/NIRCam Point-spread Function Library on Exoplanet Imaging Detection Sensitivity}",
+      journal = {\aj},
+     keywords = {Direct imaging, High contrast techniques, Exoplanet astronomy, Earth and Planetary Astrophysics, Instrumentation and Methods for Astrophysics},
+         year = 2027,
+        month = jan,
+       volume = {173},
+       number = {1},
+          eid = {16},
+        pages = {16},
+          doi = {10.3847/1538-3881/aec21d},
 archivePrefix = {arXiv},
        eprint = {2611.18912},
  primaryClass = {astro-ph.EP},
-       adsurl = {https://scixplorer.org/abs/2026arXiv261118912F},
+       adsurl = {https://scixplorer.org/abs/2027AJ....173...16F},
       adsnote = {Provided by the SAO/NASA Astrophysics Data System}
 }
-
 
 ```
 
